@@ -1,0 +1,26 @@
+:root {
+  font-family: Inter, system-ui, sans-serif;
+  color: #e2e8f0;
+  background: radial-gradient(circle at top, #172554, #020617 60%);
+}
+
+body { margin: 0; }
+
+.page { max-width: 1200px; margin: 0 auto; padding: 32px; }
+.hero h1 { margin: 0; font-size: 2rem; }
+.hero p { color: #94a3b8; margin-top: 6px; }
+
+.kpi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 22px 0; }
+.charts { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+.card { background: rgba(15, 23, 42, 0.8); border: 1px solid rgba(148, 163, 184, 0.2); border-radius: 16px; padding: 18px; backdrop-filter: blur(8px); }
+.card h3 { margin-top: 0; color: #cbd5e1; }
+.card strong { font-size: 1.7rem; }
+
+.loading { padding: 60px; color: white; text-align: center; }
+
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { border-bottom: 1px solid rgba(148, 163, 184, 0.2); text-align: left; padding: 10px; }
+.risk { border-radius: 999px; padding: 4px 10px; font-size: 12px; }
+.risk.высокий { background: rgba(239,68,68,.2); color: #fca5a5; }
+.risk.средний { background: rgba(245,158,11,.2); color: #fcd34d; }
+.risk.низкий { background: rgba(16,185,129,.2); color: #6ee7b7; }
